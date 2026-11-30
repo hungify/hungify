@@ -1,9 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&color=C2F784&size=35&width=900&height=100&lines=Hello+World%2C+I'm+Hung+!)](https://git.io/typing-svg) 
-_Quote Today (11/29/2026, 11:46:14 AM)_
+_Quote Today (11/30/2026, 12:21:04 PM)_
 ___
->**_We are bacteria to the universe. We’re basically monkeys on a small rock orbiting a small backwards star in a huge galaxy, which is in an absolutely staggeringly gigantic universe, which itself may be part of a gigantic multiverse._**
+>**_Stoicism teaches how to keep a calm and rational mind no matter what happens to you and it helps you understand and focus on what you can control and not worry about and accept what you can’t control._**
 ___
 
-## __**_Naval Ravikant_**
+## __**_Jonas Salzgeber_**
 
 ![RobotDance](src/assets/images/robot-dancing-dribble.gif?style=center)
