@@ -1,9 +1,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&color=C2F784&size=35&width=900&height=100&lines=Hello+World%2C+I'm+Hung+!)](https://git.io/typing-svg) 
-_Quote Today (12/04/2026, 05:58:14 AM)_
+_Quote Today (12/04/2026, 07:11:43 PM)_
 ___
->**_To not be distracted by the darkness of others, to head towards the light. To be good without hesitation, even when other people are not. That’s our job._**
+>**_It’s waiting that helps you as an investor, and a lot of people just can’t stand to wait._**
 ___
 
-## __**_The Daily Stoic_**
+## __**_Charlie Munger_**
 
 ![RobotDance](src/assets/images/robot-dancing-dribble.gif?style=center)
